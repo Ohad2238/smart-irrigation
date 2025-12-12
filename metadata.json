@@ -1,0 +1,5 @@
+{
+  "name": "GreenGuard - Smart Irrigation Builder",
+  "description": "A companion app for Arduino-based automated watering projects. Generate code, manage components, and get AI assistance for wiring.",
+  "requestFramePermissions": []
+}
